@@ -1,0 +1,44 @@
+# WordPress GitIgnore
+wp-config.php
+wp-content/uploads/
+wp-content/blogs.dir/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+wp-content/cache/
+wp-content/languages/plugins/
+wp-content/languages/themes/
+
+# Environment and sensitive files
+.env
+.env.local
+*.log
+*.sql
+*.zip
+*.bak
+
+# Node
+node_modules/
+npm-debug.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# DalatVibe Rescue Scripts
+rescue.php
+move_to_root.php
+fix_links.php
+run_migration.php
+cleanup_ftp.js
+fix_theme.js
+check_ftp.js
+nuclear_fix.js
+extract_data*.js
+migration_data.json
+current_wp_config.php
+temp_seed.js
+extract_seed_data.js
+upload_migration.js
+do_migrate.php

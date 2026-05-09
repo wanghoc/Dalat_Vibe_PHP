@@ -1,0 +1,54 @@
+/* Home Page Styles */
+.dv-hero{position:relative;min-height:100vh;display:flex;overflow:hidden}
+.dv-hero__bg{position:absolute;inset:0}
+.dv-hero__bg img{width:100%;height:100%;object-fit:cover}
+.dv-hero__bg::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,23,42,.7),rgba(15,23,42,.3))}
+.dv-hero__content{position:relative;z-index:2;display:flex;align-items:center;width:100%;padding:calc(var(--nav-h) + 2rem) 0 2rem}
+.dv-hero__grid{display:grid;grid-template-columns:1fr;gap:2rem;width:100%}
+@media(min-width:768px){.dv-hero__grid{grid-template-columns:1.2fr 1fr;gap:3rem}}
+.dv-hero__text{display:flex;flex-direction:column;justify-content:center}
+.dv-hero__label{font-size:.6875rem;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.3em;margin-bottom:1rem}
+.dv-hero__title{font-family:var(--font-tenor);font-size:clamp(2.5rem,6vw,4.5rem);color:#fff;line-height:1.1;margin-bottom:1.5rem;white-space:pre-line}
+.dv-hero__subtitle{font-size:1rem;color:rgba(255,255,255,.7);max-width:440px;line-height:1.7;margin-bottom:2rem}
+.dv-hero__actions{display:flex;flex-wrap:wrap;gap:.75rem}
+
+/* Weather column in hero */
+.dv-hero__weather{display:flex;align-items:center;justify-content:center}
+.dv-weather-col{display:flex;flex-direction:column;align-items:center;text-align:center;padding:2rem 1.5rem;border-left:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);backdrop-filter:blur(8px);border-radius:var(--radius-lg)}
+.dv-weather-col__icon{margin-bottom:.75rem}
+.dv-weather-col__temp{font-family:var(--font-tenor);font-size:clamp(3rem,8vw,5rem);color:#fff}
+.dv-weather-col__desc{font-size:.875rem;color:rgba(255,255,255,.9);text-transform:uppercase;letter-spacing:.25em;margin:.75rem 0 1.5rem}
+.dv-weather-col__stats{display:flex;flex-direction:column;gap:.75rem;color:rgba(255,255,255,.8);font-size:.875rem}
+.dv-weather-col__stats>div{display:flex;align-items:center;gap:.5rem}
+.dv-weather-col__tip{font-size:.75rem;color:rgba(255,255,255,.6);font-style:italic;margin-top:1.5rem;max-width:200px}
+
+/* Sections */
+.dv-section{padding:4rem 0}
+.dv-section__header{display:flex;align-items:center;justify-content:space-between;margin-bottom:2rem;flex-wrap:wrap;gap:1rem}
+.dv-section__label{font-size:.6875rem;color:var(--color-muted);text-transform:uppercase;letter-spacing:.2em;margin-bottom:.25rem}
+.dv-section__title{font-family:var(--font-tenor);font-size:clamp(1.375rem,3vw,1.75rem);color:var(--color-fg)}
+.dv-section__link{font-size:.8125rem;color:var(--color-muted);display:flex;align-items:center;gap:.25rem;transition:color .2s}
+.dv-section__link:hover{color:var(--color-fg)}
+
+/* Horizontal scroll */
+.dv-scroll-row{display:flex;gap:1.25rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:1rem;scrollbar-width:none}
+.dv-scroll-row::-webkit-scrollbar{display:none}
+
+/* Local eats grid */
+.dv-eats-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.5rem}
+.dv-eat-card{display:flex;align-items:center;gap:1.25rem;padding:1.25rem;background:var(--color-card);border:1px solid rgba(0,0,0,0.05);border-radius:var(--radius-lg);box-shadow:0 4px 12px rgba(0,0,0,0.03);transition:all 0.3s ease}
+.dv-eat-card:hover{box-shadow:0 12px 24px rgba(0,0,0,0.08);transform:translateY(-4px);border-color:rgba(0,0,0,0.1)}
+.dv-eat-card__img{width:96px;height:96px;border-radius:1rem;overflow:hidden;flex-shrink:0;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
+.dv-eat-card__img img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease}
+.dv-eat-card:hover .dv-eat-card__img img{transform:scale(1.1)}
+.dv-eat-card__info{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.dv-eat-card__name{font-family:var(--font-tenor);font-size:1.125rem;margin-bottom:.375rem;color:var(--color-dark)}
+.dv-eat-card__location{font-size:.75rem;color:var(--color-muted);display:flex;align-items:center;gap:.375rem;margin-bottom:0.5rem}
+.dv-eat-card__rating{display:inline-flex;align-items:center;gap:.25rem;font-size:.75rem;font-weight:600;color:var(--color-dark);background:#fef3c7;padding:0.25rem 0.5rem;border-radius:0.5rem;width:fit-content}
+
+/* Map section */
+.dv-map-section{background:var(--color-dark);border-radius:var(--radius-lg);padding:3rem 2rem;text-align:center;color:#fff}
+.dv-map-section h2{font-family:var(--font-tenor);font-size:1.5rem;margin-bottom:.5rem}
+.dv-map-section p{color:rgba(255,255,255,.6);font-size:.875rem;margin-bottom:2rem}
+.dv-map-embed{border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9}
+.dv-map-embed iframe{width:100%;height:100%;border:none}

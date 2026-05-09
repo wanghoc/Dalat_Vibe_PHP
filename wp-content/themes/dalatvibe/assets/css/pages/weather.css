@@ -1,0 +1,11 @@
+/* Weather Page Styles */
+.dv-weather-page{min-height:100vh;background:var(--color-dark);padding-top:calc(var(--nav-h) + 2rem);padding-bottom:4rem}
+.dv-weather-page .dv-section__label{color:rgba(255,255,255,.5)}
+.dv-weather-page .dv-section__title{color:#fff}
+.dv-weather-hero-grid{display:grid;grid-template-columns:1fr;gap:1.5rem}
+@media(min-width:768px){.dv-weather-hero-grid{grid-template-columns:1fr 1fr}}
+.dv-weather-main-card{background:rgba(255,255,255,.1);backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,.15);border-radius:var(--radius-lg);padding:2rem 2.5rem;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center}
+.dv-weather-main-card .temp{font-family:var(--font-tenor);font-size:clamp(5rem,12vw,9rem);color:#fff}
+.dv-weather-main-card .desc{font-size:1rem;color:rgba(255,255,255,.8);text-transform:uppercase;letter-spacing:.25em;margin:.5rem 0 2rem}
+.dv-weather-stats{display:flex;flex-wrap:wrap;justify-content:center;gap:1.5rem;color:rgba(255,255,255,.7);font-size:.875rem}
+.dv-weather-stats>div{display:flex;align-items:center;gap:.5rem}
